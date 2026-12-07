@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" role="img" aria-labelledby="brandTitle brandDesc">
+<title id="brandTitle">Five Crowns</title><desc id="brandDesc">Premium royal-gold Five Crowns logo with five-jewel crown emblem and Elderreach subtitle.</desc>
+<defs>
+<linearGradient id="gold" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#fff8d6"/><stop offset=".27" stop-color="#f7d689"/><stop offset=".53" stop-color="#b6742a"/><stop offset=".7" stop-color="#ffe3a1"/><stop offset="1" stop-color="#ab6d23"/></linearGradient>
+<linearGradient id="rim" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#ffe3aa"/><stop offset=".6" stop-color="#ba7830"/><stop offset="1" stop-color="#ffeac4"/></linearGradient>
+<linearGradient id="dark" x1="0" x2=".8" y1="0" y2="1"><stop stop-color="#1a3358"/><stop offset="1" stop-color="#061329"/></linearGradient>
+<filter id="sh" x="-20%" y="-20%" width="150%" height="170%"><feDropShadow dx="0" dy="7" stdDeviation="6" flood-opacity=".86"/></filter>
+</defs>
+<g transform="translate(8 5)" filter="url(#sh)">
+<path d="M40 35H232V195Q232 240 136 278 40 240 40 195Z" fill="#07101e" stroke="url(#rim)" stroke-width="7"/>
+<path d="M53 48H219V191Q219 224 136 264 53 224 53 191Z" fill="url(#dark)" stroke="#6b5738" stroke-width="2"/>
+<path d="M58 108L76 141 90 85 113 132 136 68 159 132 181 85 196 141 215 108 200 191H72Z" fill="url(#gold)" stroke="#ffefc0" stroke-width="3" stroke-linejoin="round"/>
+<path d="M75 175H197L194 198H78Z" fill="#86511b" stroke="#fbe1a5" stroke-width="3"/>
+<g stroke="#f9dc9c" stroke-width="2"><circle cx="58" cy="107" r="5" fill="#fff7d9"/><circle cx="90" cy="84" r="5" fill="#fff7d9"/><circle cx="136" cy="67" r="7" fill="#fff7d9"/><circle cx="181" cy="84" r="5" fill="#fff7d9"/><circle cx="215" cy="107" r="5" fill="#fff7d9"/><path d="M97 157l10-10 10 10-10 10Z" fill="#a6213c"/><path d="M126 159l10-13 10 13-10 13Z" fill="#227fba"/><path d="M155 157l10-10 10 10-10 10Z" fill="#158e70"/></g>
+</g>
+<g filter="url(#sh)">
+<text x="275" y="154" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="90" letter-spacing="-1.5" fill="#2d170c" stroke="#2d170c" stroke-width="5" paint-order="stroke">FIVE CROWNS</text>
+<text x="275" y="149" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="90" letter-spacing="-1.5" fill="url(#gold)" stroke="#ffefd0" stroke-width="1.1" paint-order="stroke">FIVE CROWNS</text>
+</g>
+<path d="M285 186H952" stroke="#a77b3f" stroke-width="2"/><path d="M285 188H952" stroke="#f5dba1" stroke-opacity=".52"/>
+<text x="615" y="229" fill="#f7d9a0" font-family="Georgia, serif" font-weight="bold" font-size="27" text-anchor="middle" letter-spacing="4.8">THE KINGDOM OF ELDERREACH</text>
+<path d="M288 230h120m405 0h135" stroke="#bb9250" stroke-opacity=".55" stroke-width="2"/>
+</svg>
